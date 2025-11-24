@@ -1,2 +1,4 @@
-# student_report_generator
-**Hello my name is kuldeep**
+# (Basic) student_report_generator
+This is a elementry model of -- Instant Student Report Generator is a Python-based tool that creates a complete, ready-to-share report for any student within seconds. It combines both fee and academic details to give a single, clear view of the student’s status.​
+The system shows current fee payment status (paid, pending ) along with academic performance such as marks, grades, and overall result. This report can be used by students as a digital fee receipt and report card, and by institutes for quick verification, record-keeping, and printing official copies.​
+Designed for schools, colleges, and coaching institutes, the project focuses on reducing manual work, avoiding calculation errors, and making report generation faster and more reliable for both administration and students.
